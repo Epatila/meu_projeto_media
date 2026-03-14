@@ -1,0 +1,29 @@
+# Calculadora de Média com Flask
+
+Este projeto é uma aplicação web simples feita em Python usando Flask.
+
+## Funcionalidades
+
+- Inserir três notas
+- Calcular a média
+- Mostrar o resultado na página
+
+## Tecnologias utilizadas
+
+- Python
+- Flask
+- HTML
+
+## Como executar o projeto
+
+1. Instale as dependências:
+
+pip install -r requirements.txt
+
+2. Execute o projeto:
+
+python app.py
+
+3. Abra no navegador:
+
+http://127.0.0.1:5000
